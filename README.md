@@ -1,1 +1,2 @@
-# mph-numeracy-lab
+# MPH Numeracy Lab V2.2 PWA
+Deploy all files together at the root of an HTTPS static website (e.g. GitHub Pages). Do not upload only index.html. Open the resulting URL in Safari on iPhone or Chrome on Android. On iPhone use Share > Add to Home Screen; on Android use Install app or browser menu. Wait for Offline ready before disconnecting. Local test: python -m http.server 8000 from this folder, then open http://localhost:8000 on the same computer. Phone access via ordinary LAN HTTP does not enable service workers. History is stored per browser/origin; no automatic migration or sync. Updates activate after old app windows close. The question engine is unchanged from V2.1.
